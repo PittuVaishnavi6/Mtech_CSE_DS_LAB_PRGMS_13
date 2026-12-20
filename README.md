@@ -1,6 +1,7 @@
 #Data Science Lab
 
 #R Programming – Laboratory Assignments
+
 #Q1. Data Cleaning, Preprocessing and Statistical Analysis
 Import a dataset from an online source using R programming. Perform the following operations:
 - Display the structure, number of observations, variables and summary of the dataset.
@@ -11,6 +12,7 @@ Import a dataset from an online source using R programming. Perform the followin
 Suggested Dataset: Wine Quality Dataset
 
 Required R Packages: dplyr, moments, ggplot2
+
 #Q2. Exploratory Data Analysis and Graphical Representation
 Import a suitable dataset containing multiple numerical and categorical attributes. Perform exploratory data analysis using R programming.
 - Perform univariate and multivariate analysis of the dataset.
@@ -21,6 +23,7 @@ Import a suitable dataset containing multiple numerical and categorical attribut
 Suggested Dataset: Mall Customer Segmentation Dataset
 
 Required R Packages: ggplot2, GGally, andrews, corrplot
+
 #Q3. Simple and Multiple Linear Regression Analysis
 Import an automobile dataset from an online source and develop regression models to estimate automobile prices based on different features.
 - Implement Simple Linear Regression using one independent variable.
@@ -31,6 +34,7 @@ Import an automobile dataset from an online source and develop regression models
 Suggested Dataset: Automobile Price Prediction Dataset
 
 Required R Packages: stats, MASS, caret
+
 #Q4. Binary Classification Using Logistic Regression
 Import a suitable customer dataset from an online source and develop a Logistic Regression model to predict whether a customer will subscribe to a term deposit.
 - Perform data preprocessing and identify relevant independent variables.
@@ -42,6 +46,7 @@ Import a suitable customer dataset from an online source and develop a Logistic 
 Suggested Dataset: Bank Marketing Dataset
 
 Required R Packages: MASS, ResourceSelection, pROC, caret
+
 #Q5. Comparative Study of Classification Algorithms
 Import a suitable dataset and implement different machine learning classification algorithms using R programming.
 - Perform data cleaning, preprocessing and feature selection.
